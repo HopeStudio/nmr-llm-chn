@@ -1,0 +1,55 @@
+﻿figure,spectrum,formula,level,model,correct,total,accuracy
+word_fig2_heatmap,hnmr,with,全部,DeepSeek-V4-Pro,107.0,115.0,93.04
+word_fig2_heatmap,cnmr,with,全部,DeepSeek-V4-Pro,104.0,115.0,90.43
+word_fig2_heatmap,combine,with,全部,DeepSeek-V4-Pro,111.0,115.0,96.52
+word_fig2_heatmap,hnmr,without,全部,DeepSeek-V4-Pro,75.0,115.0,65.22
+word_fig2_heatmap,cnmr,without,全部,DeepSeek-V4-Pro,71.0,115.0,61.74
+word_fig2_heatmap,combine,without,全部,DeepSeek-V4-Pro,103.0,115.0,89.57
+word_fig2_heatmap,hnmr,with,全部,Qwen3.6-Plus,107.0,115.0,93.04
+word_fig2_heatmap,cnmr,with,全部,Qwen3.6-Plus,103.0,115.0,89.57
+word_fig2_heatmap,combine,with,全部,Qwen3.6-Plus,108.0,115.0,93.91
+word_fig2_heatmap,hnmr,without,全部,Qwen3.6-Plus,71.0,115.0,61.74
+word_fig2_heatmap,cnmr,without,全部,Qwen3.6-Plus,61.0,115.0,53.04
+word_fig2_heatmap,combine,without,全部,Qwen3.6-Plus,85.0,115.0,73.91
+word_fig2_heatmap,hnmr,with,全部,MiMo-V2.5-Pro,102.0,115.0,88.7
+word_fig2_heatmap,cnmr,with,全部,MiMo-V2.5-Pro,92.0,115.0,80.0
+word_fig2_heatmap,combine,with,全部,MiMo-V2.5-Pro,103.0,115.0,89.57
+word_fig2_heatmap,hnmr,without,全部,MiMo-V2.5-Pro,63.0,115.0,54.78
+word_fig2_heatmap,cnmr,without,全部,MiMo-V2.5-Pro,45.0,115.0,39.13
+word_fig2_heatmap,combine,without,全部,MiMo-V2.5-Pro,78.0,115.0,67.83
+word_fig2_heatmap,hnmr,with,全部,Doubao-Seed-2.0-Pro,95.0,115.0,82.61
+word_fig2_heatmap,cnmr,with,全部,Doubao-Seed-2.0-Pro,86.0,115.0,74.78
+word_fig2_heatmap,combine,with,全部,Doubao-Seed-2.0-Pro,110.0,115.0,95.65
+word_fig2_heatmap,hnmr,without,全部,Doubao-Seed-2.0-Pro,57.0,115.0,49.57
+word_fig2_heatmap,cnmr,without,全部,Doubao-Seed-2.0-Pro,42.0,115.0,36.52
+word_fig2_heatmap,combine,without,全部,Doubao-Seed-2.0-Pro,77.0,115.0,66.96
+word_fig2_heatmap,hnmr,with,全部,Kimi-K2.5,63.0,115.0,54.78
+word_fig2_heatmap,cnmr,with,全部,Kimi-K2.5,57.0,115.0,49.57
+word_fig2_heatmap,combine,with,全部,Kimi-K2.5,72.0,115.0,62.61
+word_fig2_heatmap,hnmr,without,全部,Kimi-K2.5,23.0,115.0,20.0
+word_fig2_heatmap,cnmr,without,全部,Kimi-K2.5,19.0,115.0,16.52
+word_fig2_heatmap,combine,without,全部,Kimi-K2.5,41.0,115.0,35.65
+word_fig2_heatmap,hnmr,with,全部,混元 hy3-preview,37.0,91.0,40.66
+word_fig2_heatmap,cnmr,with,全部,混元 hy3-preview,40.0,115.0,34.78
+word_fig2_heatmap,combine,with,全部,混元 hy3-preview,59.0,115.0,51.3
+word_fig2_heatmap,hnmr,without,全部,混元 hy3-preview,14.0,115.0,12.17
+word_fig2_heatmap,cnmr,without,全部,混元 hy3-preview,11.0,115.0,9.57
+word_fig2_heatmap,combine,without,全部,混元 hy3-preview,21.0,115.0,18.26
+word_fig2_heatmap,hnmr,with,全部,MiMo-V2-Flash,38.0,115.0,33.04
+word_fig2_heatmap,cnmr,with,全部,MiMo-V2-Flash,29.0,115.0,25.22
+word_fig2_heatmap,combine,with,全部,MiMo-V2-Flash,,,
+word_fig2_heatmap,hnmr,without,全部,MiMo-V2-Flash,13.0,115.0,11.3
+word_fig2_heatmap,cnmr,without,全部,MiMo-V2-Flash,8.0,115.0,6.96
+word_fig2_heatmap,combine,without,全部,MiMo-V2-Flash,,,
+word_fig2_heatmap,hnmr,with,全部,Qwen-Max,21.0,115.0,18.26
+word_fig2_heatmap,cnmr,with,全部,Qwen-Max,19.0,115.0,16.52
+word_fig2_heatmap,combine,with,全部,Qwen-Max,,,
+word_fig2_heatmap,hnmr,without,全部,Qwen-Max,5.0,115.0,4.35
+word_fig2_heatmap,cnmr,without,全部,Qwen-Max,3.0,115.0,2.61
+word_fig2_heatmap,combine,without,全部,Qwen-Max,,,
+word_fig2_heatmap,hnmr,with,全部,MiniMax 组合方案,23.0,115.0,20.0
+word_fig2_heatmap,cnmr,with,全部,MiniMax 组合方案,23.0,115.0,20.0
+word_fig2_heatmap,combine,with,全部,MiniMax 组合方案,91.0,115.0,79.13
+word_fig2_heatmap,hnmr,without,全部,MiniMax 组合方案,12.0,115.0,10.43
+word_fig2_heatmap,cnmr,without,全部,MiniMax 组合方案,12.0,115.0,10.43
+word_fig2_heatmap,combine,without,全部,MiniMax 组合方案,45.0,115.0,39.13

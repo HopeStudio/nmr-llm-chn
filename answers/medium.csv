@@ -1,0 +1,39 @@
+NMR_Challenge_ID,Formula,True names,SMILES
+36,C9H10O,propiophenone,CCC(=O)c1ccccc1
+54,C12H8Br2,"1,4-dibromobiphenyl",BrC1=CC=C(C2=CC=C(Br)C=C2)C=C1
+107,C10H14,"1,2,4,5-tetramethylbenzene",Cc1cc(C)c(C)cc1C
+42,C14H15N,dibenzylamine,C(NCc1ccccc1)c2ccccc2
+63,C9H12O3,"1,3,5-trimethoxybenzene",COc1cc(OC)cc(OC)c1
+30,C6H10O3,propionic anhydride,CCC(=O)OC(=O)CC
+22,C6H10O4,diethyloxalate,CCOC(=O)C(=O)OCC
+27,C9H10O2,2-phenylpropionic acid,CC(C(O)=O)c1ccccc1
+53,C9H10O2,benzyl acetate,CC(=O)OCc1ccccc1
+90,C9H10O2,benzyloxyacetaldehyde,O=CCOCc1ccccc1
+67,C9H10O2,ethyl benzoate,CCOC(=O)c1ccccc1
+142,C9H10O2,phenoxy-2-propanone,CC(=O)COc1ccccc1
+69,C9H10O2,methyl p-toluate,COC(=O)c1ccc(C)cc1
+45,C9H10O2,p-tolyl acetate,CC(=O)Oc1ccc(C)cc1
+33,C5H16N2,tetramethylenediamine,CN(CCN(C)C)C
+82,C5H10O,2-methylbut-3-en-2-ol,CC(C)(O)C=C
+83,C8H7N,benzyl cyanide,N#CCc1ccccc1
+52,C7H1O4,"3,3-dimethylglutaric acid",CC(C)(CC(O)=O)CC(O)=O
+59,C9H10O2,4-methoxyacetophenone,COc1ccc(cc1)C(C)=O
+76,C3H4Cl4,"2,3-dichloropropene",ClCC(Cl)=C
+145,C9H10O,2-phenylpropionaldehyde,CC(C=O)c1ccccc1
+127,C7H5NO3,p-nitrobenzaldehyde,[O-][N+](=O)c1ccc(C=O)cc1
+140,C6H8O7,citric acid,OC(=O)CC(O)(CC(O)=O)C(O)=O
+81,C3H7NO,dimethylformamide,CN(C)C=O
+178,C6H11O2Cl,4-chlorobutyl acetate,CC(=O)OCCCCCl
+185,C9H11NO2,ethyl 4-aminobenzoate,CCOC(=O)c1ccc(N)cc1
+158,C10H10O4,dimethyl phthalate,COC(=O)c1ccccc1C(=O)OC
+184,C7H14,methylcyclohexane,CC1CCCCC1
+187,C8H14,"2,5-dimethylhexa-2,4-diene",CC(C)=CC=C(C)C
+136,C10H14O2,3-(benzyloxy)propan-1-ol,OCCCOCc1ccccc1
+133,C14H22O,"3,5-di-tert-butylphenol",CC(C)(C)c1cc(O)cc(c1)C(C)(C)C
+186,C7H16O4,"1,1,3,3-tetramethoxypropane",COC(CC(OC)OC)OC
+117,C3H8O3,"propane-1,2,3-triol",OCC(O)CO
+174,C20H18O3,"4,4',4''-(ethane-1,1,1-triyl)triphenol",CC(c1ccc(O)cc1)(c2ccc(O)cc2)c3ccc(O)cc3
+198,C10H8N2,"4,4'-bipyridine",c1cc(ccn1)c2ccncc2
+223,C6H6N2O,isonicotinamide,NC(=O)c1ccncc1
+177,C6H8O4,(E)-4-ethoxy-4-oxobut-2-enoic acid,CCOC(=O)\C=C\C(O)=O
+163,C4H6O4S,"2,2'-thiodiacetic acid",OC(=O)CSCC(O)=O

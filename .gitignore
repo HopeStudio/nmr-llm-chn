@@ -1,0 +1,21 @@
+# 密钥：只提交模板，不提交真实 .env
+.env
+.env.*
+!.env.example
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# matplotlib 字体/配置缓存
+.mplconfig/
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

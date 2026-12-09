@@ -1,0 +1,28 @@
+﻿figure,spectrum,formula,level,model,correct,total,accuracy
+ppt_hnmr_with_formula,hnmr,with,easy,DeepSeek-V4-Pro,52.0,53.0,98.11
+ppt_hnmr_with_formula,hnmr,with,easy,Qwen3.6-Plus,51.0,53.0,96.23
+ppt_hnmr_with_formula,hnmr,with,easy,MiMo-V2.5-Pro,49.0,53.0,92.45
+ppt_hnmr_with_formula,hnmr,with,easy,Doubao-Seed-2.0-Pro,48.0,53.0,90.57
+ppt_hnmr_with_formula,hnmr,with,easy,Kimi-K2.5,37.0,53.0,69.81
+ppt_hnmr_with_formula,hnmr,with,easy,混元 hy3-preview,30.0,53.0,56.6
+ppt_hnmr_with_formula,hnmr,with,easy,MiMo-V2-Flash,28.0,53.0,52.83
+ppt_hnmr_with_formula,hnmr,with,easy,Qwen-Max,19.0,53.0,35.85
+ppt_hnmr_with_formula,hnmr,with,easy,MiniMax M2.1-hs,19.0,53.0,35.85
+ppt_hnmr_with_formula,hnmr,with,medium,DeepSeek-V4-Pro,35.0,38.0,92.11
+ppt_hnmr_with_formula,hnmr,with,medium,Qwen3.6-Plus,34.0,38.0,89.47
+ppt_hnmr_with_formula,hnmr,with,medium,MiMo-V2.5-Pro,34.0,38.0,89.47
+ppt_hnmr_with_formula,hnmr,with,medium,Doubao-Seed-2.0-Pro,29.0,38.0,76.32
+ppt_hnmr_with_formula,hnmr,with,medium,Kimi-K2.5,19.0,38.0,50.0
+ppt_hnmr_with_formula,hnmr,with,medium,混元 hy3-preview,7.0,38.0,18.42
+ppt_hnmr_with_formula,hnmr,with,medium,MiMo-V2-Flash,7.0,38.0,18.42
+ppt_hnmr_with_formula,hnmr,with,medium,Qwen-Max,2.0,38.0,5.26
+ppt_hnmr_with_formula,hnmr,with,medium,MiniMax M2.1-hs,4.0,38.0,10.53
+ppt_hnmr_with_formula,hnmr,with,hard,DeepSeek-V4-Pro,20.0,24.0,83.33
+ppt_hnmr_with_formula,hnmr,with,hard,Qwen3.6-Plus,22.0,24.0,91.67
+ppt_hnmr_with_formula,hnmr,with,hard,MiMo-V2.5-Pro,19.0,24.0,79.17
+ppt_hnmr_with_formula,hnmr,with,hard,Doubao-Seed-2.0-Pro,18.0,24.0,75.0
+ppt_hnmr_with_formula,hnmr,with,hard,Kimi-K2.5,7.0,24.0,29.17
+ppt_hnmr_with_formula,hnmr,with,hard,混元 hy3-preview,,,
+ppt_hnmr_with_formula,hnmr,with,hard,MiMo-V2-Flash,3.0,24.0,12.5
+ppt_hnmr_with_formula,hnmr,with,hard,Qwen-Max,0.0,24.0,0.0
+ppt_hnmr_with_formula,hnmr,with,hard,MiniMax M2.1-hs,0.0,24.0,0.0

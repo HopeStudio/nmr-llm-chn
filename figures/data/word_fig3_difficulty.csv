@@ -1,0 +1,127 @@
+﻿figure,spectrum,formula,level,model,correct,total,accuracy
+word_fig3_difficulty,hnmr,with,easy,DeepSeek-V4-Pro,52.0,53.0,98.11
+word_fig3_difficulty,hnmr,with,medium,DeepSeek-V4-Pro,35.0,38.0,92.11
+word_fig3_difficulty,hnmr,with,hard,DeepSeek-V4-Pro,20.0,24.0,83.33
+word_fig3_difficulty,hnmr,with,easy,Qwen3.6-Plus,51.0,53.0,96.23
+word_fig3_difficulty,hnmr,with,medium,Qwen3.6-Plus,34.0,38.0,89.47
+word_fig3_difficulty,hnmr,with,hard,Qwen3.6-Plus,22.0,24.0,91.67
+word_fig3_difficulty,hnmr,with,easy,MiMo-V2.5-Pro,49.0,53.0,92.45
+word_fig3_difficulty,hnmr,with,medium,MiMo-V2.5-Pro,34.0,38.0,89.47
+word_fig3_difficulty,hnmr,with,hard,MiMo-V2.5-Pro,19.0,24.0,79.17
+word_fig3_difficulty,hnmr,with,easy,Doubao-Seed-2.0-Pro,48.0,53.0,90.57
+word_fig3_difficulty,hnmr,with,medium,Doubao-Seed-2.0-Pro,29.0,38.0,76.32
+word_fig3_difficulty,hnmr,with,hard,Doubao-Seed-2.0-Pro,18.0,24.0,75.0
+word_fig3_difficulty,hnmr,with,easy,Kimi-K2.5,37.0,53.0,69.81
+word_fig3_difficulty,hnmr,with,medium,Kimi-K2.5,19.0,38.0,50.0
+word_fig3_difficulty,hnmr,with,hard,Kimi-K2.5,7.0,24.0,29.17
+word_fig3_difficulty,hnmr,with,easy,混元 hy3-preview,30.0,53.0,56.6
+word_fig3_difficulty,hnmr,with,medium,混元 hy3-preview,7.0,38.0,18.42
+word_fig3_difficulty,hnmr,with,hard,混元 hy3-preview,,,
+word_fig3_difficulty,hnmr,with,easy,MiniMax 组合方案,19.0,53.0,35.85
+word_fig3_difficulty,hnmr,with,medium,MiniMax 组合方案,4.0,38.0,10.53
+word_fig3_difficulty,hnmr,with,hard,MiniMax 组合方案,0.0,24.0,0.0
+word_fig3_difficulty,cnmr,with,easy,DeepSeek-V4-Pro,50.0,53.0,94.34
+word_fig3_difficulty,cnmr,with,medium,DeepSeek-V4-Pro,34.0,38.0,89.47
+word_fig3_difficulty,cnmr,with,hard,DeepSeek-V4-Pro,20.0,24.0,83.33
+word_fig3_difficulty,cnmr,with,easy,Qwen3.6-Plus,52.0,53.0,98.11
+word_fig3_difficulty,cnmr,with,medium,Qwen3.6-Plus,34.0,38.0,89.47
+word_fig3_difficulty,cnmr,with,hard,Qwen3.6-Plus,17.0,24.0,70.83
+word_fig3_difficulty,cnmr,with,easy,MiMo-V2.5-Pro,49.0,53.0,92.45
+word_fig3_difficulty,cnmr,with,medium,MiMo-V2.5-Pro,27.0,38.0,71.05
+word_fig3_difficulty,cnmr,with,hard,MiMo-V2.5-Pro,16.0,24.0,66.67
+word_fig3_difficulty,cnmr,with,easy,Doubao-Seed-2.0-Pro,47.0,53.0,88.68
+word_fig3_difficulty,cnmr,with,medium,Doubao-Seed-2.0-Pro,26.0,38.0,68.42
+word_fig3_difficulty,cnmr,with,hard,Doubao-Seed-2.0-Pro,13.0,24.0,54.17
+word_fig3_difficulty,cnmr,with,easy,Kimi-K2.5,30.0,53.0,56.6
+word_fig3_difficulty,cnmr,with,medium,Kimi-K2.5,19.0,38.0,50.0
+word_fig3_difficulty,cnmr,with,hard,Kimi-K2.5,8.0,24.0,33.33
+word_fig3_difficulty,cnmr,with,easy,混元 hy3-preview,24.0,53.0,45.28
+word_fig3_difficulty,cnmr,with,medium,混元 hy3-preview,12.0,38.0,31.58
+word_fig3_difficulty,cnmr,with,hard,混元 hy3-preview,4.0,24.0,16.67
+word_fig3_difficulty,cnmr,with,easy,MiniMax 组合方案,18.0,53.0,33.96
+word_fig3_difficulty,cnmr,with,medium,MiniMax 组合方案,4.0,38.0,10.53
+word_fig3_difficulty,cnmr,with,hard,MiniMax 组合方案,1.0,24.0,4.17
+word_fig3_difficulty,combine,with,easy,DeepSeek-V4-Pro,53.0,53.0,100.0
+word_fig3_difficulty,combine,with,medium,DeepSeek-V4-Pro,35.0,38.0,92.11
+word_fig3_difficulty,combine,with,hard,DeepSeek-V4-Pro,23.0,24.0,95.83
+word_fig3_difficulty,combine,with,easy,Qwen3.6-Plus,53.0,53.0,100.0
+word_fig3_difficulty,combine,with,medium,Qwen3.6-Plus,34.0,38.0,89.47
+word_fig3_difficulty,combine,with,hard,Qwen3.6-Plus,21.0,24.0,87.5
+word_fig3_difficulty,combine,with,easy,MiMo-V2.5-Pro,52.0,53.0,98.11
+word_fig3_difficulty,combine,with,medium,MiMo-V2.5-Pro,30.0,38.0,78.95
+word_fig3_difficulty,combine,with,hard,MiMo-V2.5-Pro,21.0,24.0,87.5
+word_fig3_difficulty,combine,with,easy,Doubao-Seed-2.0-Pro,52.0,53.0,98.11
+word_fig3_difficulty,combine,with,medium,Doubao-Seed-2.0-Pro,35.0,38.0,92.11
+word_fig3_difficulty,combine,with,hard,Doubao-Seed-2.0-Pro,23.0,24.0,95.83
+word_fig3_difficulty,combine,with,easy,Kimi-K2.5,42.0,53.0,79.25
+word_fig3_difficulty,combine,with,medium,Kimi-K2.5,19.0,38.0,50.0
+word_fig3_difficulty,combine,with,hard,Kimi-K2.5,11.0,24.0,45.83
+word_fig3_difficulty,combine,with,easy,混元 hy3-preview,39.0,53.0,73.58
+word_fig3_difficulty,combine,with,medium,混元 hy3-preview,14.0,38.0,36.84
+word_fig3_difficulty,combine,with,hard,混元 hy3-preview,6.0,24.0,25.0
+word_fig3_difficulty,combine,with,easy,MiniMax 组合方案,49.0,53.0,92.45
+word_fig3_difficulty,combine,with,medium,MiniMax 组合方案,25.0,38.0,65.79
+word_fig3_difficulty,combine,with,hard,MiniMax 组合方案,17.0,24.0,70.83
+word_fig3_difficulty,hnmr,without,easy,DeepSeek-V4-Pro,38.0,53.0,71.7
+word_fig3_difficulty,hnmr,without,medium,DeepSeek-V4-Pro,25.0,38.0,65.79
+word_fig3_difficulty,hnmr,without,hard,DeepSeek-V4-Pro,12.0,24.0,50.0
+word_fig3_difficulty,hnmr,without,easy,Qwen3.6-Plus,36.0,53.0,67.92
+word_fig3_difficulty,hnmr,without,medium,Qwen3.6-Plus,26.0,38.0,68.42
+word_fig3_difficulty,hnmr,without,hard,Qwen3.6-Plus,9.0,24.0,37.5
+word_fig3_difficulty,hnmr,without,easy,MiMo-V2.5-Pro,35.0,53.0,66.04
+word_fig3_difficulty,hnmr,without,medium,MiMo-V2.5-Pro,22.0,38.0,57.89
+word_fig3_difficulty,hnmr,without,hard,MiMo-V2.5-Pro,6.0,24.0,25.0
+word_fig3_difficulty,hnmr,without,easy,Doubao-Seed-2.0-Pro,30.0,53.0,56.6
+word_fig3_difficulty,hnmr,without,medium,Doubao-Seed-2.0-Pro,17.0,38.0,44.74
+word_fig3_difficulty,hnmr,without,hard,Doubao-Seed-2.0-Pro,10.0,24.0,41.67
+word_fig3_difficulty,hnmr,without,easy,Kimi-K2.5,15.0,53.0,28.3
+word_fig3_difficulty,hnmr,without,medium,Kimi-K2.5,5.0,38.0,13.16
+word_fig3_difficulty,hnmr,without,hard,Kimi-K2.5,3.0,24.0,12.5
+word_fig3_difficulty,hnmr,without,easy,混元 hy3-preview,11.0,53.0,20.75
+word_fig3_difficulty,hnmr,without,medium,混元 hy3-preview,2.0,38.0,5.26
+word_fig3_difficulty,hnmr,without,hard,混元 hy3-preview,1.0,24.0,4.17
+word_fig3_difficulty,hnmr,without,easy,MiniMax 组合方案,10.0,53.0,18.87
+word_fig3_difficulty,hnmr,without,medium,MiniMax 组合方案,2.0,38.0,5.26
+word_fig3_difficulty,hnmr,without,hard,MiniMax 组合方案,0.0,24.0,0.0
+word_fig3_difficulty,cnmr,without,easy,DeepSeek-V4-Pro,36.0,53.0,67.92
+word_fig3_difficulty,cnmr,without,medium,DeepSeek-V4-Pro,21.0,38.0,55.26
+word_fig3_difficulty,cnmr,without,hard,DeepSeek-V4-Pro,14.0,24.0,58.33
+word_fig3_difficulty,cnmr,without,easy,Qwen3.6-Plus,34.0,53.0,64.15
+word_fig3_difficulty,cnmr,without,medium,Qwen3.6-Plus,15.0,38.0,39.47
+word_fig3_difficulty,cnmr,without,hard,Qwen3.6-Plus,12.0,24.0,50.0
+word_fig3_difficulty,cnmr,without,easy,MiMo-V2.5-Pro,26.0,53.0,49.06
+word_fig3_difficulty,cnmr,without,medium,MiMo-V2.5-Pro,12.0,38.0,31.58
+word_fig3_difficulty,cnmr,without,hard,MiMo-V2.5-Pro,7.0,24.0,29.17
+word_fig3_difficulty,cnmr,without,easy,Doubao-Seed-2.0-Pro,26.0,53.0,49.06
+word_fig3_difficulty,cnmr,without,medium,Doubao-Seed-2.0-Pro,11.0,38.0,28.95
+word_fig3_difficulty,cnmr,without,hard,Doubao-Seed-2.0-Pro,5.0,24.0,20.83
+word_fig3_difficulty,cnmr,without,easy,Kimi-K2.5,10.0,53.0,18.87
+word_fig3_difficulty,cnmr,without,medium,Kimi-K2.5,9.0,38.0,23.68
+word_fig3_difficulty,cnmr,without,hard,Kimi-K2.5,0.0,24.0,0.0
+word_fig3_difficulty,cnmr,without,easy,混元 hy3-preview,6.0,53.0,11.32
+word_fig3_difficulty,cnmr,without,medium,混元 hy3-preview,5.0,38.0,13.16
+word_fig3_difficulty,cnmr,without,hard,混元 hy3-preview,0.0,24.0,0.0
+word_fig3_difficulty,cnmr,without,easy,MiniMax 组合方案,10.0,53.0,18.87
+word_fig3_difficulty,cnmr,without,medium,MiniMax 组合方案,2.0,38.0,5.26
+word_fig3_difficulty,cnmr,without,hard,MiniMax 组合方案,0.0,24.0,0.0
+word_fig3_difficulty,combine,without,easy,DeepSeek-V4-Pro,49.0,53.0,92.45
+word_fig3_difficulty,combine,without,medium,DeepSeek-V4-Pro,34.0,38.0,89.47
+word_fig3_difficulty,combine,without,hard,DeepSeek-V4-Pro,20.0,24.0,83.33
+word_fig3_difficulty,combine,without,easy,Qwen3.6-Plus,44.0,53.0,83.02
+word_fig3_difficulty,combine,without,medium,Qwen3.6-Plus,28.0,38.0,73.68
+word_fig3_difficulty,combine,without,hard,Qwen3.6-Plus,13.0,24.0,54.17
+word_fig3_difficulty,combine,without,easy,MiMo-V2.5-Pro,42.0,53.0,79.25
+word_fig3_difficulty,combine,without,medium,MiMo-V2.5-Pro,24.0,38.0,63.16
+word_fig3_difficulty,combine,without,hard,MiMo-V2.5-Pro,12.0,24.0,50.0
+word_fig3_difficulty,combine,without,easy,Doubao-Seed-2.0-Pro,38.0,53.0,71.7
+word_fig3_difficulty,combine,without,medium,Doubao-Seed-2.0-Pro,25.0,38.0,65.79
+word_fig3_difficulty,combine,without,hard,Doubao-Seed-2.0-Pro,14.0,24.0,58.33
+word_fig3_difficulty,combine,without,easy,Kimi-K2.5,25.0,53.0,47.17
+word_fig3_difficulty,combine,without,medium,Kimi-K2.5,10.0,38.0,26.32
+word_fig3_difficulty,combine,without,hard,Kimi-K2.5,6.0,24.0,25.0
+word_fig3_difficulty,combine,without,easy,混元 hy3-preview,16.0,53.0,30.19
+word_fig3_difficulty,combine,without,medium,混元 hy3-preview,3.0,38.0,7.89
+word_fig3_difficulty,combine,without,hard,混元 hy3-preview,2.0,24.0,8.33
+word_fig3_difficulty,combine,without,easy,MiniMax 组合方案,30.0,53.0,56.6
+word_fig3_difficulty,combine,without,medium,MiniMax 组合方案,11.0,38.0,28.95
+word_fig3_difficulty,combine,without,hard,MiniMax 组合方案,4.0,24.0,16.67

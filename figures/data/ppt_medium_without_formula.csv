@@ -1,0 +1,16 @@
+﻿figure,spectrum,formula,level,model,correct,total,accuracy
+ppt_medium_without_formula,hnmr,without,medium,DeepSeek-V4-Pro,25,38,65.79
+ppt_medium_without_formula,hnmr,without,medium,Qwen3.6-Plus,26,38,68.42
+ppt_medium_without_formula,hnmr,without,medium,MiMo-V2.5-Pro,22,38,57.89
+ppt_medium_without_formula,hnmr,without,medium,Doubao-Seed-2.0-Pro,17,38,44.74
+ppt_medium_without_formula,hnmr,without,medium,Kimi-K2.5,5,38,13.16
+ppt_medium_without_formula,cnmr,without,medium,DeepSeek-V4-Pro,21,38,55.26
+ppt_medium_without_formula,cnmr,without,medium,Qwen3.6-Plus,15,38,39.47
+ppt_medium_without_formula,cnmr,without,medium,MiMo-V2.5-Pro,12,38,31.58
+ppt_medium_without_formula,cnmr,without,medium,Doubao-Seed-2.0-Pro,11,38,28.95
+ppt_medium_without_formula,cnmr,without,medium,Kimi-K2.5,9,38,23.68
+ppt_medium_without_formula,combine,without,medium,DeepSeek-V4-Pro,34,38,89.47
+ppt_medium_without_formula,combine,without,medium,Qwen3.6-Plus,28,38,73.68
+ppt_medium_without_formula,combine,without,medium,MiMo-V2.5-Pro,24,38,63.16
+ppt_medium_without_formula,combine,without,medium,Doubao-Seed-2.0-Pro,25,38,65.79
+ppt_medium_without_formula,combine,without,medium,Kimi-K2.5,10,38,26.32

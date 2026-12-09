@@ -1,0 +1,28 @@
+﻿figure,spectrum,formula,level,model,correct,total,accuracy
+ppt_cnmr_without_formula,cnmr,without,easy,DeepSeek-V4-Pro,36,53,67.92
+ppt_cnmr_without_formula,cnmr,without,easy,Qwen3.6-Plus,34,53,64.15
+ppt_cnmr_without_formula,cnmr,without,easy,MiMo-V2.5-Pro,26,53,49.06
+ppt_cnmr_without_formula,cnmr,without,easy,Doubao-Seed-2.0-Pro,26,53,49.06
+ppt_cnmr_without_formula,cnmr,without,easy,Kimi-K2.5,10,53,18.87
+ppt_cnmr_without_formula,cnmr,without,easy,混元 hy3-preview,6,53,11.32
+ppt_cnmr_without_formula,cnmr,without,easy,MiMo-V2-Flash,7,53,13.21
+ppt_cnmr_without_formula,cnmr,without,easy,Qwen-Max,3,53,5.66
+ppt_cnmr_without_formula,cnmr,without,easy,MiniMax M2.1-hs,10,53,18.87
+ppt_cnmr_without_formula,cnmr,without,medium,DeepSeek-V4-Pro,21,38,55.26
+ppt_cnmr_without_formula,cnmr,without,medium,Qwen3.6-Plus,15,38,39.47
+ppt_cnmr_without_formula,cnmr,without,medium,MiMo-V2.5-Pro,12,38,31.58
+ppt_cnmr_without_formula,cnmr,without,medium,Doubao-Seed-2.0-Pro,11,38,28.95
+ppt_cnmr_without_formula,cnmr,without,medium,Kimi-K2.5,9,38,23.68
+ppt_cnmr_without_formula,cnmr,without,medium,混元 hy3-preview,5,38,13.16
+ppt_cnmr_without_formula,cnmr,without,medium,MiMo-V2-Flash,1,38,2.63
+ppt_cnmr_without_formula,cnmr,without,medium,Qwen-Max,0,38,0.0
+ppt_cnmr_without_formula,cnmr,without,medium,MiniMax M2.1-hs,2,38,5.26
+ppt_cnmr_without_formula,cnmr,without,hard,DeepSeek-V4-Pro,14,24,58.33
+ppt_cnmr_without_formula,cnmr,without,hard,Qwen3.6-Plus,12,24,50.0
+ppt_cnmr_without_formula,cnmr,without,hard,MiMo-V2.5-Pro,7,24,29.17
+ppt_cnmr_without_formula,cnmr,without,hard,Doubao-Seed-2.0-Pro,5,24,20.83
+ppt_cnmr_without_formula,cnmr,without,hard,Kimi-K2.5,0,24,0.0
+ppt_cnmr_without_formula,cnmr,without,hard,混元 hy3-preview,0,24,0.0
+ppt_cnmr_without_formula,cnmr,without,hard,MiMo-V2-Flash,0,24,0.0
+ppt_cnmr_without_formula,cnmr,without,hard,Qwen-Max,0,24,0.0
+ppt_cnmr_without_formula,cnmr,without,hard,MiniMax M2.1-hs,0,24,0.0

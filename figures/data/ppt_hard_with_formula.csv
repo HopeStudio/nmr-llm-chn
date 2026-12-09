@@ -1,0 +1,16 @@
+﻿figure,spectrum,formula,level,model,correct,total,accuracy
+ppt_hard_with_formula,hnmr,with,hard,DeepSeek-V4-Pro,20,24,83.33
+ppt_hard_with_formula,hnmr,with,hard,Qwen3.6-Plus,22,24,91.67
+ppt_hard_with_formula,hnmr,with,hard,MiMo-V2.5-Pro,19,24,79.17
+ppt_hard_with_formula,hnmr,with,hard,Doubao-Seed-2.0-Pro,18,24,75.0
+ppt_hard_with_formula,hnmr,with,hard,Kimi-K2.5,7,24,29.17
+ppt_hard_with_formula,cnmr,with,hard,DeepSeek-V4-Pro,20,24,83.33
+ppt_hard_with_formula,cnmr,with,hard,Qwen3.6-Plus,17,24,70.83
+ppt_hard_with_formula,cnmr,with,hard,MiMo-V2.5-Pro,16,24,66.67
+ppt_hard_with_formula,cnmr,with,hard,Doubao-Seed-2.0-Pro,13,24,54.17
+ppt_hard_with_formula,cnmr,with,hard,Kimi-K2.5,8,24,33.33
+ppt_hard_with_formula,combine,with,hard,DeepSeek-V4-Pro,23,24,95.83
+ppt_hard_with_formula,combine,with,hard,Qwen3.6-Plus,21,24,87.5
+ppt_hard_with_formula,combine,with,hard,MiMo-V2.5-Pro,21,24,87.5
+ppt_hard_with_formula,combine,with,hard,Doubao-Seed-2.0-Pro,23,24,95.83
+ppt_hard_with_formula,combine,with,hard,Kimi-K2.5,11,24,45.83

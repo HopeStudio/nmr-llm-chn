@@ -1,0 +1,54 @@
+NMR_Challenge_ID,Formula,True names,SMILES
+56,C4H8O2,ethyl acetate,CCOC(C)=O
+84,C4H10O,butan-2-ol,CCC(C)O
+35,C5H8O,cyclopentanone,O=C1CCCC1
+108,C9H12,mesitylene,Cc1cc(C)cc(C)c1
+15,C6H8O2,"1,4-Cyclohexanedione",O=C1CCC(=O)CC1
+95,C6H4Br2,"1,4-dibromobenzene",Brc1ccc(Br)cc1
+17,C4H8Cl2,"1,4-dichlorobutane",ClCCCCCl
+66,C3H6O,acetone,CC(C)=O
+134,C2H6O,ethanol,CCO
+57,C9H10O2,4-ethoxybenzaldehyde,CCOc1ccc(C=O)cc1
+122,C9H10O2,phenyl propionate,CCC(=O)Oc1ccccc1
+73,C6H10O2,"hexane-2,5-dion",CC(=O)CCC(C)=O
+79,C4H8O,butan-2-one,CCC(C)=O
+72,C5H10O3,diethyl-carbonate,CCOC(=O)OCC
+80,C5H12N2O,tetramethylurea,CN(C)C(=O)N(C)C
+47,C2H5NO,acetamide,CC(N)=O
+100,C5H9BrO2,ethyl-2-bromopropionate,CCOC(CCBr)=O
+70,C9H10O2,4-ethylbenzoic acid,CCc1ccc(cc1)C(O)=O
+88,C8H14O3,butyric anhydride,CCCC(=O)OC(=O)CCC
+116,C6H6,benzene,c1ccccc1
+153,C9H10O2,Hydrocinnamic acid,OC(=O)CCc1ccccc1
+74,C7H8,toluene,Cc1ccccc1
+111,C2H5I,iodoethane,CCI
+124,C8H8O2,4-methoxybenzaldehyde,COc1ccc(C=O)cc1
+125,C8H10O2,4-methoxybenzyl alcohol,COc1ccc(CO)cc1
+151,C9H11NO,para-dimethylaminobenzaldehyde,CN(C)c1ccc(C=O)cc1
+123,C10H14,t-butylbenzene,CC(C)(C)c1ccccc1
+166,C6H12,cyclohexane,C1CCCCC1
+143,C2H3N,acetonitrile,CC#N
+103,C5H12,pentane,CCCCC
+159,C2H6SO,dimethyl sulfoxide,C[S](C)=O
+115,CH4O,methanol,CO
+105,C4H10O,diethyl ether,CCOCC
+148,C4H8O,tetrahydrofuran,C1CCOC1
+165,C7H8O,anisole,COc1ccccc1
+87,C4H10O2,dimethoxyethane,COCCOC
+160,C6H5Cl,chlorobenzene,Clc1ccccc1
+154,C10H15N,isopropylbenzylamin,CC(C)NCc1ccccc1
+131,C7H12O,cycloheptanone,O=C1CCCCCC1
+129,C5H5N,pyridine,c1ccncc1
+149,C4H5N,pyrrole,[nH]1cccc1
+126,C8H10,p-xylene,Cc1ccc(C)cc1
+182,C8H10,o-xylene,Cc1ccccc1C
+171,C3H7NO,n-methylacetamide,CNC(C)=O
+128,C8H10O,2-phenylethan-1-ol,OCCc1ccccc1
+118,C5H9N,3-methylbutanenitrile,CC(C)CC#N
+114,C9H10O,1-phenylpropan-2-one,CC(=O)Cc1ccccc1
+119,C6H5OBr,2-bromophenol,Oc1ccccc1Br
+209,C7H5ClO2,4-chlorobenzoic acid,OC(=O)c1ccc(Cl)cc1
+222,C8H10BrN,"4-bromo-n,n-dimethylaniline",CN(C)c1ccc(Br)cc1
+213,C6H7N,4-methylpyridine,Cc1ccncc1
+235,C3H4O4,malonic acid,OC(=O)CC(O)=O
+170,C4H10N2,piperazine,C1CNCCN1

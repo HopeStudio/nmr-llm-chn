@@ -1,0 +1,16 @@
+﻿figure,spectrum,formula,level,model,correct,total,accuracy
+ppt_easy_with_formula,hnmr,with,easy,DeepSeek-V4-Pro,52,53,98.11
+ppt_easy_with_formula,hnmr,with,easy,Qwen3.6-Plus,51,53,96.23
+ppt_easy_with_formula,hnmr,with,easy,MiMo-V2.5-Pro,49,53,92.45
+ppt_easy_with_formula,hnmr,with,easy,Doubao-Seed-2.0-Pro,48,53,90.57
+ppt_easy_with_formula,hnmr,with,easy,Kimi-K2.5,37,53,69.81
+ppt_easy_with_formula,cnmr,with,easy,DeepSeek-V4-Pro,50,53,94.34
+ppt_easy_with_formula,cnmr,with,easy,Qwen3.6-Plus,52,53,98.11
+ppt_easy_with_formula,cnmr,with,easy,MiMo-V2.5-Pro,49,53,92.45
+ppt_easy_with_formula,cnmr,with,easy,Doubao-Seed-2.0-Pro,47,53,88.68
+ppt_easy_with_formula,cnmr,with,easy,Kimi-K2.5,30,53,56.6
+ppt_easy_with_formula,combine,with,easy,DeepSeek-V4-Pro,53,53,100.0
+ppt_easy_with_formula,combine,with,easy,Qwen3.6-Plus,53,53,100.0
+ppt_easy_with_formula,combine,with,easy,MiMo-V2.5-Pro,52,53,98.11
+ppt_easy_with_formula,combine,with,easy,Doubao-Seed-2.0-Pro,52,53,98.11
+ppt_easy_with_formula,combine,with,easy,Kimi-K2.5,42,53,79.25

@@ -1,0 +1,6 @@
+matplotlib
+pandas
+python-dotenv
+rdkit
+requests
+tabulate

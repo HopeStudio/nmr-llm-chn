@@ -1,0 +1,7 @@
+﻿figure,spectrum,formula,level,model,correct,total,accuracy
+word_fig1_overall,全部,全部,全部,DeepSeek-V4-Pro,571,690,82.75
+word_fig1_overall,全部,全部,全部,Qwen3.6-Plus,535,690,77.54
+word_fig1_overall,全部,全部,全部,MiMo-V2.5-Pro,483,690,70.0
+word_fig1_overall,全部,全部,全部,Doubao-Seed-2.0-Pro,467,690,67.68
+word_fig1_overall,全部,全部,全部,Kimi-K2.5,275,690,39.86
+word_fig1_overall,全部,全部,全部,MiniMax 组合方案,206,690,29.86

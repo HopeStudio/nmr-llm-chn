@@ -1,0 +1,2005 @@
+[
+  {
+    "formula": "C4H8O3",
+    "nmr_challenge_id": 21,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 173.38,
+        "range": [
+          173.44,
+          173.32
+        ],
+        "hydrogens": 1,
+        "integral": 0.86,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 61.66,
+        "range": [
+          61.73,
+          61.59
+        ],
+        "hydrogens": 4,
+        "integral": 4.07,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 60.63,
+        "range": [
+          60.69,
+          60.56
+        ],
+        "hydrogens": 5,
+        "integral": 4.76,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 14.18,
+        "range": [
+          14.25,
+          14.12
+        ],
+        "hydrogens": 3,
+        "integral": 3.3,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H10O2",
+    "nmr_challenge_id": 137,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 190.07,
+        "range": [
+          190.32,
+          189.82
+        ],
+        "hydrogens": 1,
+        "integral": 1.1,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 161.47,
+        "range": [
+          161.59,
+          161.35
+        ],
+        "hydrogens": 0,
+        "integral": 0.2,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 136.01,
+        "range": [
+          136.13,
+          135.88
+        ],
+        "hydrogens": 2,
+        "integral": 1.71,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 128.29,
+        "range": [
+          128.47,
+          128.11
+        ],
+        "hydrogens": 2,
+        "integral": 1.97,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 124.89,
+        "range": [
+          125.05,
+          124.74
+        ],
+        "hydrogens": 0,
+        "integral": 0.22,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 120.55,
+        "range": [
+          120.71,
+          120.4
+        ],
+        "hydrogens": 2,
+        "integral": 2.05,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 112.57,
+        "range": [
+          112.69,
+          112.45
+        ],
+        "hydrogens": 2,
+        "integral": 1.92,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "H (s)",
+        "shift": 64.21,
+        "range": [
+          64.35,
+          64.07
+        ],
+        "hydrogens": 2,
+        "integral": 1.79,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "I (s)",
+        "shift": 14.72,
+        "range": [
+          14.85,
+          14.58
+        ],
+        "hydrogens": 1,
+        "integral": 1.05,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H10O2",
+    "nmr_challenge_id": 75,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 207.22,
+        "range": [
+          207.34,
+          207.1
+        ],
+        "hydrogens": 0,
+        "integral": 0.18,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 162.43,
+        "range": [
+          162.55,
+          162.31
+        ],
+        "hydrogens": 0,
+        "integral": 0.35,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 136.22,
+        "range": [
+          136.34,
+          136.1
+        ],
+        "hydrogens": 3,
+        "integral": 3.33,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 129.91,
+        "range": [
+          130.03,
+          129.79
+        ],
+        "hydrogens": 3,
+        "integral": 2.89,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 119.3,
+        "range": [
+          119.41,
+          119.18
+        ],
+        "hydrogens": 0,
+        "integral": 0.34,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 118.94,
+        "range": [
+          119.17,
+          118.71
+        ],
+        "hydrogens": 5,
+        "integral": 5.05,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 118.55,
+        "range": [
+          118.68,
+          118.42
+        ],
+        "hydrogens": 3,
+        "integral": 2.98,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "H (s)",
+        "shift": 31.62,
+        "range": [
+          31.74,
+          31.5
+        ],
+        "hydrogens": 2,
+        "integral": 1.78,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "I (s)",
+        "shift": 8.27,
+        "range": [
+          8.46,
+          8.08
+        ],
+        "hydrogens": 2,
+        "integral": 2.1,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H10O2",
+    "nmr_challenge_id": 152,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 154.71,
+        "range": [
+          154.82,
+          154.61
+        ],
+        "hydrogens": 0,
+        "integral": 0.23,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 129.86,
+        "range": [
+          129.97,
+          129.75
+        ],
+        "hydrogens": 3,
+        "integral": 2.95,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 124.44,
+        "range": [
+          124.55,
+          124.34
+        ],
+        "hydrogens": 0,
+        "integral": 0.38,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 120.72,
+        "range": [
+          120.84,
+          120.61
+        ],
+        "hydrogens": 3,
+        "integral": 2.59,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 117.21,
+        "range": [
+          117.32,
+          117.1
+        ],
+        "hydrogens": 2,
+        "integral": 2.21,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 63.37,
+        "range": [
+          63.5,
+          63.25
+        ],
+        "hydrogens": 2,
+        "integral": 2.01,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 62.05,
+        "range": [
+          62.17,
+          61.93
+        ],
+        "hydrogens": 4,
+        "integral": 3.59,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "H (s)",
+        "shift": 30.94,
+        "range": [
+          31.07,
+          30.81
+        ],
+        "hydrogens": 3,
+        "integral": 3.04,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C14H14SO",
+    "nmr_challenge_id": 51,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 130.24,
+        "range": [
+          130.3,
+          130.17
+        ],
+        "hydrogens": 3,
+        "integral": 2.91,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 130.19,
+        "range": [
+          130.24,
+          130.14
+        ],
+        "hydrogens": 0,
+        "integral": 0.32,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 129.06,
+        "range": [
+          129.12,
+          129.0
+        ],
+        "hydrogens": 3,
+        "integral": 3.02,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 128.47,
+        "range": [
+          128.53,
+          128.4
+        ],
+        "hydrogens": 2,
+        "integral": 1.7,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 57.32,
+        "range": [
+          57.4,
+          57.24
+        ],
+        "hydrogens": 2,
+        "integral": 2.05,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H10O2",
+    "nmr_challenge_id": 168,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 158.6,
+        "range": [
+          158.73,
+          158.47
+        ],
+        "hydrogens": 0,
+        "integral": 0.16,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 129.65,
+        "range": [
+          129.76,
+          129.54
+        ],
+        "hydrogens": 2,
+        "integral": 1.96,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 121.37,
+        "range": [
+          121.87,
+          120.86
+        ],
+        "hydrogens": 6,
+        "integral": 6.34,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 114.76,
+        "range": [
+          114.87,
+          114.64
+        ],
+        "hydrogens": 2,
+        "integral": 2.06,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 68.79,
+        "range": [
+          69.36,
+          68.23
+        ],
+        "hydrogens": 6,
+        "integral": 6.14,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 50.3,
+        "range": [
+          50.41,
+          50.18
+        ],
+        "hydrogens": 1,
+        "integral": 0.56,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 44.9,
+        "range": [
+          45.01,
+          44.78
+        ],
+        "hydrogens": 1,
+        "integral": 0.79,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H10O2",
+    "nmr_challenge_id": 132,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 168.1,
+        "range": [
+          168.22,
+          167.99
+        ],
+        "hydrogens": 5,
+        "integral": 5.08,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 140.24,
+        "range": [
+          140.35,
+          140.13
+        ],
+        "hydrogens": 9,
+        "integral": 9.02,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 131.53,
+        "range": [
+          131.72,
+          131.34
+        ],
+        "hydrogens": 1,
+        "integral": 0.78,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 129.61,
+        "range": [
+          129.71,
+          129.5
+        ],
+        "hydrogens": 6,
+        "integral": 5.67,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 125.9,
+        "range": [
+          126.03,
+          125.78
+        ],
+        "hydrogens": 1,
+        "integral": 0.66,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 125.54,
+        "range": [
+          125.7,
+          125.38
+        ],
+        "hydrogens": 1,
+        "integral": 0.8,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H10O2",
+    "nmr_challenge_id": 161,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 172.15,
+        "range": [
+          172.26,
+          172.03
+        ],
+        "hydrogens": 0,
+        "integral": 0.21,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 134.08,
+        "range": [
+          134.2,
+          133.96
+        ],
+        "hydrogens": 0,
+        "integral": 0.35,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 129.35,
+        "range": [
+          129.47,
+          129.23
+        ],
+        "hydrogens": 3,
+        "integral": 3.01,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 128.68,
+        "range": [
+          128.99,
+          128.38
+        ],
+        "hydrogens": 8,
+        "integral": 7.95,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 127.21,
+        "range": [
+          127.33,
+          127.09
+        ],
+        "hydrogens": 2,
+        "integral": 2.02,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 52.14,
+        "range": [
+          52.41,
+          51.86
+        ],
+        "hydrogens": 3,
+        "integral": 2.71,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 41.29,
+        "range": [
+          41.41,
+          41.17
+        ],
+        "hydrogens": 2,
+        "integral": 1.75,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H10O2",
+    "nmr_challenge_id": 92,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 169.42,
+        "range": [
+          169.52,
+          169.32
+        ],
+        "hydrogens": 0,
+        "integral": 0.28,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 149.48,
+        "range": [
+          149.59,
+          149.37
+        ],
+        "hydrogens": 0,
+        "integral": 0.34,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 131.27,
+        "range": [
+          131.39,
+          131.16
+        ],
+        "hydrogens": 3,
+        "integral": 3.24,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 130.23,
+        "range": [
+          130.45,
+          130.02
+        ],
+        "hydrogens": 1,
+        "integral": 0.99,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 127.07,
+        "range": [
+          127.18,
+          126.97
+        ],
+        "hydrogens": 3,
+        "integral": 3.03,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 126.2,
+        "range": [
+          126.31,
+          126.1
+        ],
+        "hydrogens": 4,
+        "integral": 3.55,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 122.0,
+        "range": [
+          122.1,
+          121.89
+        ],
+        "hydrogens": 3,
+        "integral": 2.96,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "H (s)",
+        "shift": 20.97,
+        "range": [
+          21.08,
+          20.85
+        ],
+        "hydrogens": 1,
+        "integral": 0.98,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "I (s)",
+        "shift": 16.28,
+        "range": [
+          16.39,
+          16.18
+        ],
+        "hydrogens": 1,
+        "integral": 0.62,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C10H16",
+    "nmr_challenge_id": 172,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 137.91,
+        "range": [
+          137.98,
+          137.84
+        ],
+        "hydrogens": 1,
+        "integral": 1.35,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 134.29,
+        "range": [
+          134.35,
+          134.22
+        ],
+        "hydrogens": 1,
+        "integral": 0.75,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 51.63,
+        "range": [
+          51.78,
+          51.47
+        ],
+        "hydrogens": 3,
+        "integral": 3.03,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 14.22,
+        "range": [
+          14.31,
+          14.12
+        ],
+        "hydrogens": 2,
+        "integral": 2.18,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 11.71,
+        "range": [
+          11.78,
+          11.64
+        ],
+        "hydrogens": 2,
+        "integral": 1.98,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 11.22,
+        "range": [
+          11.29,
+          11.15
+        ],
+        "hydrogens": 2,
+        "integral": 1.7,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H11NO2",
+    "nmr_challenge_id": 189,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 173.75,
+        "range": [
+          173.88,
+          173.61
+        ],
+        "hydrogens": 0,
+        "integral": 0.36,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 137.34,
+        "range": [
+          137.41,
+          137.27
+        ],
+        "hydrogens": 1,
+        "integral": 0.69,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 130.44,
+        "range": [
+          130.51,
+          130.37
+        ],
+        "hydrogens": 4,
+        "integral": 4.18,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 130.0,
+        "range": [
+          130.09,
+          129.91
+        ],
+        "hydrogens": 5,
+        "integral": 5.04,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 128.42,
+        "range": [
+          128.51,
+          128.33
+        ],
+        "hydrogens": 3,
+        "integral": 2.55,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 57.62,
+        "range": [
+          57.72,
+          57.51
+        ],
+        "hydrogens": 2,
+        "integral": 2.07,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 38.29,
+        "range": [
+          38.38,
+          38.2
+        ],
+        "hydrogens": 2,
+        "integral": 2.11,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C8H9NO2",
+    "nmr_challenge_id": 113,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 167.49,
+        "range": [
+          167.58,
+          167.4
+        ],
+        "hydrogens": 1,
+        "integral": 0.82,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 153.11,
+        "range": [
+          153.18,
+          153.04
+        ],
+        "hydrogens": 1,
+        "integral": 0.94,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 131.03,
+        "range": [
+          131.1,
+          130.96
+        ],
+        "hydrogens": 1,
+        "integral": 0.83,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 120.78,
+        "range": [
+          120.87,
+          120.69
+        ],
+        "hydrogens": 5,
+        "integral": 4.87,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 114.98,
+        "range": [
+          115.06,
+          114.91
+        ],
+        "hydrogens": 4,
+        "integral": 4.14,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 23.75,
+        "range": [
+          23.84,
+          23.66
+        ],
+        "hydrogens": 1,
+        "integral": 1.41,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C6H13ClO2",
+    "nmr_challenge_id": 104,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 101.79,
+        "range": [
+          101.85,
+          101.72
+        ],
+        "hydrogens": 1,
+        "integral": 1.16,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 62.66,
+        "range": [
+          62.73,
+          62.59
+        ],
+        "hydrogens": 2,
+        "integral": 2.06,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 44.04,
+        "range": [
+          44.13,
+          43.95
+        ],
+        "hydrogens": 2,
+        "integral": 2.05,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 15.33,
+        "range": [
+          15.4,
+          15.26
+        ],
+        "hydrogens": 2,
+        "integral": 1.73,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C4H6O2S",
+    "nmr_challenge_id": 193,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 136.88,
+        "range": [
+          136.99,
+          136.78
+        ],
+        "hydrogens": 1,
+        "integral": 0.99,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 129.93,
+        "range": [
+          130.04,
+          129.83
+        ],
+        "hydrogens": 2,
+        "integral": 2.01,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C6H8O",
+    "nmr_challenge_id": 97,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 199.71,
+        "range": [
+          199.77,
+          199.64
+        ],
+        "hydrogens": 0,
+        "integral": 0.14,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 150.74,
+        "range": [
+          150.81,
+          150.68
+        ],
+        "hydrogens": 1,
+        "integral": 0.88,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 129.83,
+        "range": [
+          129.91,
+          129.76
+        ],
+        "hydrogens": 2,
+        "integral": 2.26,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 38.07,
+        "range": [
+          38.14,
+          38.01
+        ],
+        "hydrogens": 3,
+        "integral": 2.83,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 25.64,
+        "range": [
+          25.7,
+          25.57
+        ],
+        "hydrogens": 3,
+        "integral": 2.85,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 22.69,
+        "range": [
+          22.77,
+          22.62
+        ],
+        "hydrogens": 3,
+        "integral": 3.04,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H10O",
+    "nmr_challenge_id": 176,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 136.7,
+        "range": [
+          136.77,
+          136.63
+        ],
+        "hydrogens": 0,
+        "integral": 0.31,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 131.13,
+        "range": [
+          131.2,
+          131.07
+        ],
+        "hydrogens": 1,
+        "integral": 1.14,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 128.63,
+        "range": [
+          128.72,
+          128.57
+        ],
+        "hydrogens": 4,
+        "integral": 3.69,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 128.53,
+        "range": [
+          128.57,
+          128.47
+        ],
+        "hydrogens": 1,
+        "integral": 1.19,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 127.72,
+        "range": [
+          127.79,
+          127.66
+        ],
+        "hydrogens": 2,
+        "integral": 1.79,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 126.5,
+        "range": [
+          126.56,
+          126.44
+        ],
+        "hydrogens": 3,
+        "integral": 2.73,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 63.7,
+        "range": [
+          63.79,
+          63.61
+        ],
+        "hydrogens": 2,
+        "integral": 2.14,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C13H10",
+    "nmr_challenge_id": 179,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 143.35,
+        "range": [
+          143.42,
+          143.28
+        ],
+        "hydrogens": 1,
+        "integral": 0.62,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 141.84,
+        "range": [
+          141.9,
+          141.77
+        ],
+        "hydrogens": 0,
+        "integral": 0.49,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 126.86,
+        "range": [
+          126.93,
+          126.78
+        ],
+        "hydrogens": 4,
+        "integral": 3.99,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 126.84,
+        "range": [
+          126.9,
+          126.77
+        ],
+        "hydrogens": 4,
+        "integral": 3.89,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 125.17,
+        "range": [
+          125.23,
+          125.1
+        ],
+        "hydrogens": 3,
+        "integral": 3.13,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 120.01,
+        "range": [
+          120.1,
+          119.92
+        ],
+        "hydrogens": 4,
+        "integral": 4.15,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 37.07,
+        "range": [
+          37.13,
+          37.0
+        ],
+        "hydrogens": 2,
+        "integral": 1.72,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C7H8",
+    "nmr_challenge_id": 204,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 131.04,
+        "range": [
+          131.11,
+          130.98
+        ],
+        "hydrogens": 1,
+        "integral": 1.33,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 126.64,
+        "range": [
+          126.72,
+          126.57
+        ],
+        "hydrogens": 2,
+        "integral": 1.68,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 120.83,
+        "range": [
+          120.92,
+          120.74
+        ],
+        "hydrogens": 2,
+        "integral": 1.96,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 28.06,
+        "range": [
+          28.15,
+          27.96
+        ],
+        "hydrogens": 1,
+        "integral": 1.04,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C6H12O3",
+    "nmr_challenge_id": 121,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 98.44,
+        "range": [
+          98.53,
+          98.35
+        ],
+        "hydrogens": 1,
+        "integral": 1.07,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 20.52,
+        "range": [
+          20.59,
+          20.45
+        ],
+        "hydrogens": 1,
+        "integral": 0.93,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C7H10O3",
+    "nmr_challenge_id": 139,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 177.55,
+        "range": [
+          177.66,
+          177.45
+        ],
+        "hydrogens": 1,
+        "integral": 0.87,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 44.47,
+        "range": [
+          44.56,
+          44.38
+        ],
+        "hydrogens": 5,
+        "integral": 4.88,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 32.38,
+        "range": [
+          32.45,
+          32.31
+        ],
+        "hydrogens": 1,
+        "integral": 1.12,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 28.08,
+        "range": [
+          28.17,
+          27.99
+        ],
+        "hydrogens": 4,
+        "integral": 4.13,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C6H8N2O2S",
+    "nmr_challenge_id": 183,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 128.27,
+        "range": [
+          128.34,
+          128.2
+        ],
+        "hydrogens": 3,
+        "integral": 3.08,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 125.37,
+        "range": [
+          125.43,
+          125.32
+        ],
+        "hydrogens": 2,
+        "integral": 1.8,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 114.04,
+        "range": [
+          114.1,
+          113.98
+        ],
+        "hydrogens": 1,
+        "integral": 1.13,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C10H10O",
+    "nmr_challenge_id": 169,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 210.97,
+        "range": [
+          211.07,
+          210.87
+        ],
+        "hydrogens": 0,
+        "integral": 0.28,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 136.84,
+        "range": [
+          136.91,
+          136.78
+        ],
+        "hydrogens": 0,
+        "integral": 0.37,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 133.4,
+        "range": [
+          133.46,
+          133.33
+        ],
+        "hydrogens": 0,
+        "integral": 0.37,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 128.36,
+        "range": [
+          128.45,
+          128.27
+        ],
+        "hydrogens": 3,
+        "integral": 2.82,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 127.75,
+        "range": [
+          127.82,
+          127.68
+        ],
+        "hydrogens": 2,
+        "integral": 2.06,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 127.05,
+        "range": [
+          127.14,
+          126.96
+        ],
+        "hydrogens": 3,
+        "integral": 3.21,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 126.99,
+        "range": [
+          127.06,
+          126.91
+        ],
+        "hydrogens": 3,
+        "integral": 2.87,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "H (s)",
+        "shift": 45.24,
+        "range": [
+          45.31,
+          45.18
+        ],
+        "hydrogens": 2,
+        "integral": 1.96,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "I (s)",
+        "shift": 38.31,
+        "range": [
+          38.37,
+          38.24
+        ],
+        "hydrogens": 2,
+        "integral": 2.35,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "J (s)",
+        "shift": 28.47,
+        "range": [
+          28.56,
+          28.38
+        ],
+        "hydrogens": 3,
+        "integral": 2.69,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C9H8O",
+    "nmr_challenge_id": 199,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 134.62,
+        "range": [
+          134.67,
+          134.57
+        ],
+        "hydrogens": 1,
+        "integral": 1.06,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 127.31,
+        "range": [
+          127.37,
+          127.26
+        ],
+        "hydrogens": 1,
+        "integral": 0.99,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 126.72,
+        "range": [
+          126.78,
+          126.66
+        ],
+        "hydrogens": 1,
+        "integral": 0.95,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 123.76,
+        "range": [
+          123.82,
+          123.71
+        ],
+        "hydrogens": 1,
+        "integral": 1.0,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  },
+  {
+    "formula": "C13H9N",
+    "nmr_challenge_id": 227,
+    "peaks": [
+      {
+        "name": "A (s)",
+        "shift": 148.48,
+        "range": [
+          148.56,
+          148.4
+        ],
+        "hydrogens": 1,
+        "integral": 0.55,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "B (s)",
+        "shift": 136.24,
+        "range": [
+          136.32,
+          136.17
+        ],
+        "hydrogens": 1,
+        "integral": 1.18,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "C (s)",
+        "shift": 130.6,
+        "range": [
+          130.69,
+          130.5
+        ],
+        "hydrogens": 3,
+        "integral": 3.22,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "D (s)",
+        "shift": 128.9,
+        "range": [
+          129.0,
+          128.81
+        ],
+        "hydrogens": 3,
+        "integral": 3.03,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "E (s)",
+        "shift": 128.58,
+        "range": [
+          128.67,
+          128.48
+        ],
+        "hydrogens": 3,
+        "integral": 3.06,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "F (s)",
+        "shift": 126.15,
+        "range": [
+          126.22,
+          126.07
+        ],
+        "hydrogens": 0,
+        "integral": 0.26,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      },
+      {
+        "name": "G (s)",
+        "shift": 125.83,
+        "range": [
+          125.91,
+          125.76
+        ],
+        "hydrogens": 3,
+        "integral": 2.69,
+        "class": "s",
+        "j_values": [],
+        "method": "Sum"
+      }
+    ]
+  }
+]
